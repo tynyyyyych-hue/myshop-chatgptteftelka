@@ -1,0 +1,180 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #222;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 55px 15px;
+    background: #dbeafe;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin: 0 0 12px;
+}
+
+.hero p {
+    color: #475569;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 0 18px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 15px;
+}
+
+.info h3 {
+    margin: 5px 0;
+}
+
+.price {
+    color: #2563eb;
+    font-size: 19px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.card button {
+    width: 100%;
+}
+
+footer {
+    text-align: center;
+    background: #172554;
+    color: white;
+    padding: 25px;
+    margin-top: 45px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    z-index: 5;
+}
+
+.modal-box {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    width: 100%;
+    max-width: 390px;
+    text-align: center;
+}
+
+.modal input {
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 17px;
+}
+
+#qr {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+    margin: 15px auto;
+}
+
+.close {
+    background: #64748b;
+    margin-top: 10px;
+}
+
+@media (max-width: 800px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}

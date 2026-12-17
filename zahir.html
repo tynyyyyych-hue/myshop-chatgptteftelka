@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="telman.css">
+</head>
+<body>
+   
+<header>
+    <div class="logo">МОЙ МАГАЗИН</div>
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#products">Товары</a>
+        <a href="#about">О нас</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Добро пожаловать в наш магазин!</h1>
+    <p>Качественные товары. Удобный заказ. Быстрая оплата.</p>
+    <a href="#products"><button>Посмотреть товары</button></a>
+</section>
+
+<div class="container" id="products">
+    <h2 style="text-align:center">Наши товары</h2>
+    <div class="products" id="productList"></div>
+</div>
+
+<div class="container" id="about">
+    <h2>О нас</h2>
+    <p>В нашем интернет-магазине вы можете выбрать понравившиеся товары и оформить заказ онлайн.</p>
+</div>
+
+<footer id="contact">
+    <h3>Контакты</h3>
+    <p>Телефон: +996 XXX XXX XXX</p>
+    <p>© 2026 Мой магазин</p>
+</footer>
+
+<div class="modal" id="orderModal">
+    <div class="modal-box">
+        <h2 id="modalTitle">Оформление заказа</h2>
+
+        <div id="quantityArea">
+            <p>Сколько штук вы хотите заказать?</p>
+            <input type="number" id="quantity" min="1" value="1">
+            <p id="total"></p>
+            <button onclick="showQR()">Продолжить</button>
+        </div>
+
+        <div id="paymentArea" style="display:none">
+            <h3>QR-код для оплаты</h3>
+            <p id="orderInfo"></p>
+            <img id="qr" alt="QR-код для оплаты">
+            <p>Отсканируйте QR-код и произведите оплату.</p>
+            <button onclick="confirmOrder()">Я оплатил</button>
+        </div>
+
+        <button class="close" onclick="closeModal()">Закрыть</button>
+    </div>
+</div>
+<script src="chatgpt.js"></script>
+</body>
+</html>
